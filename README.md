@@ -48,29 +48,40 @@ A production-oriented timetable generation system that automates academic schedu
 
 ---
 
+
 ### 📊 GitHub Stats & Contributions
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rakshit12902&theme=radical&hide_border=true&area=true" alt="Rakshit's Contribution Graph" width="100%" />
-</div>
-<br/>
-<div align="center">
-  <a href="https://github.com/Rakshit12902">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Rakshit12902&show_icons=true&theme=radical&hide_border=true" alt="Rakshit's GitHub Stats" width="48%" />
-  </a>
-  <a href="https://github.com/Rakshit12902">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rakshit12902&theme=radical&hide_border=true" alt="Rakshit's GitHub Streak" width="48%" />
-  </a>
-</div>
-<br/>
-<div align="center">
-  <a href="https://github.com/Rakshit12902">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Rakshit12902&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-  </a>
-</div>
 
+  <!-- GitHub Activity Graph -->
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Rakshit12902&theme=github-compact&hide_border=true"
+    alt="Rakshit Katiyar's GitHub Activity Graph"
+    width="100%"
+  />
+
+  <br><br>
+
+  <!-- GitHub Stats -->
+  <a href="https://github.com/Rakshit12902">
+    <img
+      src="https://github-readme-stats.vercel.app/api?username=Rakshit12902&show_icons=true&theme=radical&hide_border=true&include_all_commits=true"
+      alt="Rakshit Katiyar's GitHub Stats"
+      width="48%"
+    />
+  </a>
+
+  <!-- Top Languages -->
+  <a href="https://github.com/Rakshit12902">
+    <img
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rakshit12902&layout=compact&theme=radical&hide_border=true"
+      alt="Rakshit Katiyar's Top Languages"
+      width="48%"
+    />
+  </a>
+
+</div>
 ---
-
 ### 🌐 Let's Connect
 
 <p align="center">
