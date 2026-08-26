@@ -53,15 +53,6 @@ A production-oriented timetable generation system that automates academic schedu
 
 <div align="center">
 
-  <!-- GitHub Streak Stats -->
-  <a href="https://github.com/Rakshit12902">
-    <img
-      src="https://github-readme-streak-stats.herokuapp.com/?user=Rakshit12902&theme=radical&hide_border=true"
-      alt="Rakshit Katiyar's GitHub Streak"
-      width="100%"
-    />
-  </a>
-
   <br><br>
 
   <!-- GitHub Stats -->
